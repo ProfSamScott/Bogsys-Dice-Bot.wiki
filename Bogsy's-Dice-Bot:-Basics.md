@@ -18,7 +18,7 @@ You can also use a command prefix. It's dot (`.`) by default
 ### Using a mention: 
 > `@Bogsy's Dice Bot` `3d6 + 2d8 - 5`
 
-### Embedded rolls
+### Embedding a Roll
 You can also embed rolls into other messages. Use the command prefix at the start of the message, then backticks or the # character to embed a role, like this:
 > ``.The orc hits you for `d12 + 3` damage.``
 
