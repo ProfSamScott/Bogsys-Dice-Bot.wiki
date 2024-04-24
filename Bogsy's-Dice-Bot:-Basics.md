@@ -1,4 +1,3 @@
-# Bogsy's Dice Bot
 ## How to Get the Bot
 You can add the bot to any Discord server using the link below
 
