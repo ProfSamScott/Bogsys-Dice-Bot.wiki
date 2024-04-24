@@ -9,13 +9,13 @@ https://discord.com/api/oauth2/authorize?client_id=812347275698634762&permission
 The bot responds to slash commands, DMs, replies, and mentions. 
 You can also use a command prefix. It's dot (`.`) by default
 
-### Here's an example using `.`: 
+### Using the Command Prefix `.`: 
 > `.3d6 + 2d8 - 5`
 
-### Here's an example using `/roll`: 
+### Using `/roll`: 
 > `/roll command: 3d6 + 2d8 - 5`
 
-### Here's an example using a mention: 
+### Using a mention: 
 > `@Bogsy's Dice Bot` `3d6 + 2d8 - 5`
 
 ### Embedded rolls
