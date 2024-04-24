@@ -48,4 +48,4 @@ In discord, say `help` plus a key word from the list of topics below. In the [wi
 [Bogsy's Dice Bot: Terminology](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Terminology)
 
 ## List of Help Topics 
-[basics](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki), [terminology](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Terminology), tags, modifiers, quickrolls, success, multirolls, shortcuts, tables, embeddings, groups, buttons, favorites, 5e, fate, pbta, ars magica), blades in the dark, hack, bling, server, other, slash, get, support, merch, contact
+[basics](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Basics), [terminology](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Terminology), tags, modifiers, quickrolls, success, multirolls, shortcuts, tables, embeddings, groups, buttons, favorites, 5e, fate, pbta, ars magica), blades in the dark, hack, bling, server, other, slash, get, support, merch, contact
