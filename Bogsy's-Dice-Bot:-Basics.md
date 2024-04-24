@@ -18,6 +18,10 @@ You can also use a command prefix. It's dot (`.`) by default
 ## Here's an example using a mention: 
 > `@Bogsy's Dice Bot` `3d6 + 2d8 - 5`
 
+## Embedded rolls
+You can also embed rolls into other messages. Use the command prefix at the start of the message, then backticks or the # character to embed a role, like this:
+> ``.The orc hits you for `d12 + 3` damage.``
+> `.The orc hits you for #d12 + 3# damage.`
 ***
 
 # Dice Notation
@@ -30,14 +34,8 @@ A dice set is written like this: `__d__`.
 You can add and subtract dice sets. 
 > For example, `2d20 - d4 + 2d6 - 6` means roll two 20-sided dice and add them up, then subtract a 4-sided die, add two 6-sided dice, then subtract 6 from the total.
 
-Add a description on the fly like this: 
-> `d8 + 3 + 2d6 "sneak attack"`
-
-You can also embed rolls into other text. Use the command prefix, then back ticks or the # character to embed a role, like this:
-> ``.The orc hits you for `d12 + 3` damage.``
-> `.The orc hits you for #d12 + 3# damage.`
-
-
+You can add a description to the roll with quotes. 
+> For example, `d8 + 3 + 2d6 "sneak attack"` names the roll "sneak attack".
 
 ***
 
