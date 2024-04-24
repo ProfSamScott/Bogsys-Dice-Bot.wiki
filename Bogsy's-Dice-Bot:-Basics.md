@@ -44,6 +44,8 @@ You can add a description to the end of a roll using quotation marks.
 
 In discord, say `help` plus a key word from the list of topics below. In the [wiki](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki), just click on one of the keywords.
 
+***
+
 ## Next Topic
 [Terminology](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology)
 
