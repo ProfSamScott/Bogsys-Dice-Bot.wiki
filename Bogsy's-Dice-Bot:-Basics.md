@@ -42,12 +42,10 @@ You can add a description to the roll with quotes.
 
 # How to Get Help (`/help`)
 
-In discord, say `help` plus a key word from the list of topics below
-
-In the [wiki](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki), just click on one of the keywords below
+In discord, say `help` plus a key word from the list of topics below. In the [wiki](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki), just click on one of the keywords.
 
 ## Next Topic
-Bogsy's Dice Bot: Terminology
+[Bogsy's Dice Bot: Terminology](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Terminology)
 
 ## List of Help Topics 
-[basics](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki), terminology, tags, modifiers, quickrolls, success, multirolls, shortcuts, tables, embeddings, groups, buttons, favorites, 5e, fate, pbta, ars magica), blades in the dark, hack, bling, server, other, slash, get, support, merch, contact
+[basics](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki), [terminology](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Terminology), tags, modifiers, quickrolls, success, multirolls, shortcuts, tables, embeddings, groups, buttons, favorites, 5e, fate, pbta, ars magica), blades in the dark, hack, bling, server, other, slash, get, support, merch, contact
