@@ -12,9 +12,11 @@ You can also use a command prefix. It's dot (`.`) by default
 ## Here's an example using `.`: 
 > `.3d6 + 2d8 - 5`
 
-## Here's an example using `/roll` : 
+## Here's an example using `/roll`: 
 > `/roll command: 3d6 + 2d8 - 5`
 
+## Here's an example using a mention: 
+> `@Bogsy's Dice Bot` `3d6 + 2d8 - 5`
 ***
 
 # How to Roll Dice (`/roll`)
