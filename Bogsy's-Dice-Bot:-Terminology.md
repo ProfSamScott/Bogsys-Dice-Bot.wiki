@@ -8,7 +8,7 @@ A list of Dice Sets added or subtracted together (e.g. `d8 + 2d6 - d4 + 5`)
 A Roll that is compared to a target number (e.g. `d20 + 3 >= 10`, `2d6 <= 7`)
 
 ## Multiroll
-A combination of Rolls separated by a comma, or a single Roll multiplied (e.g. `d20 + 5,d6 - 2,5d4 + 3` or `10x 2d6`)
+A combination of Rolls separated by a comma, or a single Roll multiplied (e.g. `d20 + 5, d6 - 2, 5d4 + 3` or `10x 2d6`)
 
 ## Embedding
 Placing rolls in back ticks within a string of text following the command prefix (e.g. ``.You take `d6+2` damage.``)
