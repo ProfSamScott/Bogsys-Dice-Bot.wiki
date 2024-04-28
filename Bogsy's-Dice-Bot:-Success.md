@@ -1,12 +1,12 @@
 ## Success or Failure (`/roll`)
-Add `>= __` or `<= __` at the end of a [roll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology) to check for success and get a thumbs up or down.
+Add `>= __` or `<= __` at the end of a [roll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#roll) to check for success and get a thumbs up or down.
 
 > For example: `d8 + 4 + 3d6 .x2 >= 10`.
 
 ***
 
 ## Checking Success with Modifiers
-You can also use a [modifier](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Modifiers) or even a [roll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology) after `<=` and `>=` instead of a number.
+You can also use a [modifier](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Modifiers) or even a [roll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#roll) after `<=` and `>=` instead of a number.
 
 > For example, if you have a [modifier](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Modifiers) named `DC` you can use `attack + d4 >= DC`, `attack >= DC + 5`, and so on.
 
