@@ -4,12 +4,12 @@
 *** 
 
 ## Shortcut Basics (`/shortcut`, `/roll`)
-`attack == d20+str >= 5, 2d6+5` creates a new shortcut alias called `attack`. This [alias](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology) belongs to the user who created it.
+`attack == d20+str >= 5, 2d6+5` creates a new shortcut alias called `attack`. This [alias](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#user-alias) belongs to the user who created it.
 
 The double equal sign `==` makes this a shortcut command instead of a [quickroll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Quickrolls) or [modifier](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Modifiers).
 
 ### The Power of Shortcuts
-A shortcut can store any [roll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology), including [multirolls](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Multirolls), rolls with [roll tags](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Tags), [success rolls](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Success), and so on.
+A shortcut can store any [roll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#roll), including [multirolls](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Multirolls), rolls with [roll tags](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Tags), [success rolls](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Success), and so on.
 
 ### The Limitations of Shortcuts
 A shortcut can only be used on its own (for example, you can't say `attack + 3` or `attack.adv`).
