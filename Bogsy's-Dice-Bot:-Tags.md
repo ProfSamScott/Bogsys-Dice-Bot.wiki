@@ -4,49 +4,49 @@ Dice tags attach to a single [dice set](https://github.com/ProfSamScott/bogsy-s-
 Dice tags can be included in [quickrolls](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Quickrolls).
 
 ### Here are some examples
-`8d6:dl2 + 5`
+> `8d6:dl2 + 5`
 
-`3d8:rr4:ex - 2d6:/2 + 6`
+> `3d8:rr4:ex - 2d6:/2 + 6`
 
 ### The List of Dice Tags
-`:dl#` and `:dh#` drop the lowest or highest `#` dice in the [dice set](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology).
+> `:dl#` and `:dh#` drop the lowest or highest `#` dice in the [dice set](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology).
 
-`:kl#` and `:kh#` keep the lowest or highest `#` dice in the [dice set](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology) and drop the rest
+> `:kl#` and `:kh#` keep the lowest or highest `#` dice in the [dice set](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology) and drop the rest
 (You can't combine drop and keep tags in the same [dice set](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology)).
 
-`:rr#` rerolls any die of `#` or less.
+> `:rr#` rerolls any die of `#` or less.
 
-`:rr#r` keeps rerolling any die of `#` or less.
+> `:rr#r` keeps rerolling any die of `#` or less.
 
-`:min#` changes any roll less than `#` to `#`.
+> `:min#` changes any roll less than `#` to `#`.
 
-`:max#` changes any roll greater than `#` to `#`.
+> `:max#` changes any roll greater than `#` to `#`.
 
-`:c#` marks any roll of `#` or higher as [critical](https://en.wikipedia.org/wiki/Critical_hit) 🎈.
+> `:c#` marks any roll of `#` or higher as [critical](https://en.wikipedia.org/wiki/Critical_hit) 🎈.
 
-`:cl#` marks any roll of `#` or lower as [critical](https://en.wikipedia.org/wiki/Critical_hit) 🎈.
+> `:cl#` marks any roll of `#` or lower as [critical](https://en.wikipedia.org/wiki/Critical_hit) 🎈.
 
-`:cf#` marks any roll of `#` or lower as a [critical fail](https://en.wikipedia.org/wiki/Critical_hit) 💥.
+> `:cf#` marks any roll of `#` or lower as a [critical fail](https://en.wikipedia.org/wiki/Critical_hit) 💥.
 
-`:cfh#` marks any roll of `#` or higher as a [critical fail](https://en.wikipedia.org/wiki/Critical_hit) 💥.
+> `:cfh#` marks any roll of `#` or higher as a [critical fail](https://en.wikipedia.org/wiki/Critical_hit) 💥.
 
-`:nc` and `:ncf` turn off the default [critical and critical fail](https://en.wikipedia.org/wiki/Critical_hit) emojis for d20s.
+> `:nc` and `:ncf` turn off the default [critical and critical fail](https://en.wikipedia.org/wiki/Critical_hit) emojis for d20s.
 
-`:ex` makes the dice set explode (reroll on max roll).
+> `:ex` makes the dice set explode (reroll on max roll).
 
-`:ex#` explodes (rerolls) the entire [dice set](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology) if the total is `#` or higher.
+> `:ex#` explodes (rerolls) the entire [dice set](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology) if the total is `#` or higher.
 
-`:exi` and `:ex#i` make individual dice within the [dice set](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology) explode.
+> `:exi` and `:ex#i` make individual dice within the [dice set](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology) explode.
 
-`:pe` and `:pe#` are for 'penetrating' dice that explode individually but with a -1 on every die.
+> `:pe` and `:pe#` are for 'penetrating' dice that explode individually but with a -1 on every die.
 
-`:x#` multiplies the total by `#` for this [dice set](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology).
+> `:x#` multiplies the total by `#` for this [dice set](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology).
 
-`:/#` divides the total by `#`, rounding down (use `:/#u` to round up or `:/#r` to round normally).
+> `:/#` divides the total by `#`, rounding down (use `:/#u` to round up or `:/#r` to round normally).
 
-`:ct#` counts the dice that rolled `#` or more (instead of adding).
+> `:ct#` counts the dice that rolled `#` or more (instead of adding).
 
-`:big` and `:small` report the biggest or smallest (instead of adding).
+> `:big` and `:small` report the biggest or smallest (instead of adding).
 
 ***
 
@@ -56,26 +56,26 @@ Roll tags attach to the end of a roll using a `.` character.
 Roll tags modify an entire [roll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology). They cannot be included in [quickrolls](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Quickrolls).
 
 ### Here are some examples: 
-`d8+4+3d6.x2.to @MyDM`
+> `d8+4+3d6.x2.to @MyDM`
 
-`d20+3.adv.hd`
+> `d20+3.adv.hd`
 
-`sneak attack.x2.brief`
+> `sneak attack.x2.brief`
 
 ### The List of Roll Tags
-Add `.adv` or `.dis` to roll with advantage or disadvantage.
+> Add `.adv` or `.dis` to roll with advantage or disadvantage.
 
-Add `.x#` to multiply the total by `#`.
+> Add `.x#` to multiply the total by `#`.
 
-Add `.x#d` to roll the dice `#` times.
+> Add `.x#d` to roll the dice `#` times.
 
-Add `./#` to divide the total by `#`, rounding down (use `./#u` to round up or `./#r` to round normally).
+> Add `./#` to divide the total by `#`, rounding down (use `./#u` to round up or `./#r` to round normally).
 
-Add `.hd` or `.secret` to hide the roll (you'll get it as a DM).
+> Add `.hd` or `.secret` to hide the roll (you'll get it as a DM).
 
-Add `.brief` if you just want to see the final result.
+> Add `.brief` if you just want to see the final result.
 
-Add `.to @someone` or `.to #channel` to send your roll somewhere else.
+> Add `.to @someone` or `.to #channel` to send your roll somewhere else.
 
 ***
 
