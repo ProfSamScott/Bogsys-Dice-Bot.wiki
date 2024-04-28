@@ -19,11 +19,7 @@ A shortcut can only be used on its own (for example, you can't say `attack + 3` 
 ## Shortcuts with Placeholders (`/shortcut`, `/roll`)
 `attack == d20+str >= %, 2d6+5` creates a shortcut with a placeholder `%` to be filled in Later. You can specify what goes in the '%' spot when you use the shortcut.
 
-For example...
-
-`attack %12` 
-
-... will run the `attack` shortcut with '12' filled in for the placeholder.
+> For example: `attack %12` will run the `attack` shortcut with '12' filled in for the placeholder.
 
 You can put any number of placeholders in a shortcut. You can put them wherever you like and fill them with anything you like using multiple `%` after the shortcut. If you don't specify a value for a placeholder, it will be filled with nothing.
 
