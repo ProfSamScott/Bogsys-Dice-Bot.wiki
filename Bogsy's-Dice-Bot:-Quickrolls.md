@@ -10,7 +10,7 @@ You can combine quickrolls and [modifiers](https://github.com/ProfSamScott/bogsy
 ***
 
 ## Managing Quickrolls (`/list`, `/group`, `/delete`)
-Use `list` to list quickrolls in the current group and server.
+Use `list` to list quickrolls in the current [group](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Groups) and [server](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Server).
 
 Use `list ___` to search the list for something.
 
