@@ -1,5 +1,5 @@
 ## Dice Tags (`/roll`)
-Dice tags attach to a single [dice set](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology) using a `:` character.
+Dice tags attach to a single [dice set](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#dice-set) using a `:` character.
 
 Dice tags can be included in [quickrolls](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Quickrolls).
 
@@ -9,10 +9,10 @@ Dice tags can be included in [quickrolls](https://github.com/ProfSamScott/bogsy-
 > `3d8:rr4:ex - 2d6:/2 + 6`
 
 ### The List of Dice Tags
-> `:dl#` and `:dh#` drop the lowest or highest `#` dice in the [dice set](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology).
+> `:dl#` and `:dh#` drop the lowest or highest `#` dice in the [dice set](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#dice-set).
 
-> `:kl#` and `:kh#` keep the lowest or highest `#` dice in the [dice set](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology) and drop the rest
-(You can't combine drop and keep tags in the same [dice set](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology)).
+> `:kl#` and `:kh#` keep the lowest or highest `#` dice in the [dice set](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#dice-set) and drop the rest
+(You can't combine drop and keep tags in the same [dice set](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#dice-set)).
 
 > `:rr#` rerolls any die of `#` or less.
 
@@ -34,13 +34,13 @@ Dice tags can be included in [quickrolls](https://github.com/ProfSamScott/bogsy-
 
 > `:ex` makes the dice set explode (reroll on max roll).
 
-> `:ex#` explodes (rerolls) the entire [dice set](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology) if the total is `#` or higher.
+> `:ex#` explodes (rerolls) the entire [dice set](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#dice-set) if the total is `#` or higher.
 
-> `:exi` and `:ex#i` make individual dice within the [dice set](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology) explode.
+> `:exi` and `:ex#i` make individual dice within the [dice set](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#dice-set) explode.
 
 > `:pe` and `:pe#` are for 'penetrating' dice that explode individually but with a -1 on every die.
 
-> `:x#` multiplies the total by `#` for this [dice set](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology).
+> `:x#` multiplies the total by `#` for this [dice set](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#dice-set).
 
 > `:/#` divides the total by `#`, rounding down (use `:/#u` to round up or `:/#r` to round normally).
 
@@ -53,7 +53,7 @@ Dice tags can be included in [quickrolls](https://github.com/ProfSamScott/bogsy-
 ## Roll Tags (`/roll`)
 Roll tags attach to the end of a roll using a `.` character.
 
-Roll tags modify an entire [roll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology). They cannot be included in [quickrolls](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Quickrolls).
+Roll tags modify an entire [roll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#roll). They cannot be included in [quickrolls](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Quickrolls).
 
 ### Here are some examples: 
 > `d8+4+3d6.x2.to @MyDM`
