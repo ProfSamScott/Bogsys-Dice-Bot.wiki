@@ -11,7 +11,7 @@ Dice tags can be included in [quickrolls](https://github.com/ProfSamScott/bogsy-
 ### The List of Dice Tags
 `:dl#` and `:dh#` drop the lowest or highest `#` dice in the [dice set](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology).
 
-`:kl#` and `:kh#` keep the lowest or highest `#` dice in the [dice set](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology)and drop the rest
+`:kl#` and `:kh#` keep the lowest or highest `#` dice in the [dice set](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology) and drop the rest
 (You can't combine drop and keep tags in the same [dice set](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology)).
 
 `:rr#` rerolls any die of `#` or less.
