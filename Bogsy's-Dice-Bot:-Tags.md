@@ -1,4 +1,4 @@
-## Dice Tags
+## Dice Tags (`/roll`)
 Dice tags attach to a single [dice set](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology) using a `:` character.
 
 Dice tags can be included in [quickrolls](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Quickrolls).
@@ -50,7 +50,7 @@ Dice tags can be included in [quickrolls](https://github.com/ProfSamScott/bogsy-
 
 ***
 
-## Roll Tags
+## Roll Tags (`/roll`)
 Roll tags attach to the end of a roll using a `.` character.
 
 Roll tags modify an entire [roll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology). They cannot be included in [quickrolls](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Quickrolls).
