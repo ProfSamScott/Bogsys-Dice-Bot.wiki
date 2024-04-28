@@ -23,16 +23,16 @@ Add a more descriptive name in quotes like this: `str = +5 "Strength"`
 ## Auto-Update Modifiers (`/roll`)
 You can also use modifiers like a simple calculator memory.
 
-For example `hp += 2d4+2` will roll `2d4+2` and add the result to the modifier named `hp`.
+> For example `hp += 2d4+2` will roll `2d4+2` and add the result to the modifier named `hp`.
 
 You can use `+=` to add and `-=` to subtract from a modifier.
 
 ***
 
 ## Unusual Modifier Use (`/roll`)
-You can use modifiers anywhere with `{}`.
+You can use `{}` to embed modifiers anywhere in a command.
 
-For example if `mod1` is `5` and `mod2` is `6`, `{mod1}d{mod2}` will roll `5d6`.
+> For example if `mod1` is `5` and `mod2` is `6`, `{mod1}d{mod2}` will roll `5d6`.
 
 You can include `{}` in [quickrolls](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Quickrolls) and [shortcuts](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Shortcuts).
 
