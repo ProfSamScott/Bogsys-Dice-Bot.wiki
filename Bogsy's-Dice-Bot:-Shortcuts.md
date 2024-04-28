@@ -1,7 +1,9 @@
 ## Shortcuts 
 **WAIT!!! Read up on [quickrolls](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Quickrolls) and [modifiers](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Modifiers) first.** Getting to know those two topics will help put the power and limitations of shortcuts in context
 
-### Basics (`/shortcut`, `/roll`)
+*** 
+
+## Shortcut Basics (`/shortcut`, `/roll`)
 `attack == d20+str >= 5, 2d6+5` creates a new shortcut alias called `attack`. This [alias](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology) belongs to the user who created it.
 
 The double equal sign `==` makes this a shortcut command instead of a [quickroll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Quickrolls) or [modifier](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Modifiers).
@@ -12,7 +14,9 @@ A shortcut can store any [roll](https://github.com/ProfSamScott/bogsy-s-dice-bot
 ### The Limitations of Shortcuts
 A shortcut can only be used on its own (for example, you can't say `attack + 3` or `attack.adv`).
 
-### Shortcuts with Placeholders (/shortcut, /roll)
+***
+
+## Shortcuts with Placeholders (`/shortcut`, `/roll`)
 `attack == d20+str >= %, 2d6+5` creates a shortcut with a placeholder `%` to be filled in Later. You can specify what goes in the '%' spot when you use the shortcut.
 
 For example...
@@ -23,7 +27,9 @@ For example...
 
 You can put any number of placeholders in a shortcut. You can put them wherever you like and fill them with anything you like using multiple `%` after the shortcut. If you don't specify a value for a placeholder, it will be filled with nothing.
 
-## Managing Shortcuts (/list, /group, /delete)
+***
+
+## Managing Shortcuts (`/list`, `/group`, `/delete`)
 Use `list` to list shortcuts in the current [group](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Groups) and [server](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Server).
 
 Use `list ___` to search the list for something.
