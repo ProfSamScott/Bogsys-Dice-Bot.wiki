@@ -5,6 +5,8 @@ Use the `/buttons` slash command to create a set of dice buttons.
 
 > You can also send the button [rolls](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#rolls) to another channel so your buttons don't clutter things up.
 
+***
+
 ## Button Access Levels
 You can set the `access` to `private`, `public`, or `persistent`.
 
@@ -13,6 +15,8 @@ You can set the `access` to `private`, `public`, or `persistent`.
 > `public` buttons are visible to everyone. Anybody who presses the button will roll that 
 
 > `persistent` buttons are public and stay at the bottom of the channel until dismissed.
+
+***
 
 ## IMPORTANT NOTE
 When the bot restarts for an update or maintenance, existing buttons will become unresponsive.
