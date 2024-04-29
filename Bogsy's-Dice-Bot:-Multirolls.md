@@ -1,6 +1,6 @@
 ## Multirolls (`/roll`)
 
-A multiroll is a single command that causes multiple [rolls](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#roll).
+A multiroll is a single [command](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#command) that causes multiple [rolls](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#roll).
 
 ### Repetition
 You can repeat a [roll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#roll) multiple times by preceding it with `#x` like this:
