@@ -7,6 +7,8 @@ List all favorites with `fav` on its own.
 
 Clear all favorites with `fav clear`.
 
+***
+
 ## Managing and Using Favorites
 Favorites show up with a `🔹` marker when you use the `list` command.
 
