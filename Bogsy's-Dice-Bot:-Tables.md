@@ -11,7 +11,7 @@
 
 ***
 
-# Managing Tables (`/list`, `/group`, `/delete`)
+## Managing Tables (`/list`, `/group`, `/delete`)
 Use `list` to list tables in the current [group](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Groups) and [server](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Server).
 
 Use `list ___` to search the list for something.
