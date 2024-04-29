@@ -1,3 +1,9 @@
+## Command
+Any legal string of instructions for the bot, including but not limited to Rolls of all types. Includes slash commands and prefixed commands.
+
+## Command Prefix
+Instead of using slash commands, you can use the prefix (`.` by default) before a command in chat.
+
 ## Dice Set
 A collection of dice with the same number of sides (e.g. `2d6`, `5d8`, `d20`, or `5`) that are usually added together when rolled.
 
@@ -12,9 +18,6 @@ A combination of Rolls separated by a comma, or a single Roll multiplied (e.g. `
 
 ## Embedding
 Placing rolls in back ticks within a string of text following the command prefix (e.g. ``.You take `d6+2` damage.``).
-
-## Command
-Any legal string of instructions for the bot, including but not limited to Rolls of all types.
 
 ## Dice Tag
 A special instruction for a Dice Set, marked with a colon (e.g. `2d6:exi` or `d20:min10`).
