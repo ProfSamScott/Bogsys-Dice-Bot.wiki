@@ -7,6 +7,8 @@ A group is a name that you give to a set of [aliases](https://github.com/ProfSam
 
 > When you switch to an existing group, you get access to all the [aliases](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#user-alias) that were created there.
 
+*** 
+
 ## Managing Groups (`/list`, `/group`, `/rename_group`)
 Use `list` to list [aliases](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#user-alias) in the current group and [server](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Server).
 
