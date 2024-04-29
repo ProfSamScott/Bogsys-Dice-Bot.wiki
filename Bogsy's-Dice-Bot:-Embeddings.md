@@ -1,5 +1,5 @@
 # Embedded Rolls
-Use the [command prefix](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#command-prefix), then back ticks `` ` `` to embed a [roll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#roll) into an otherwise ordinary text message.
+Use the [command prefix](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#command-prefix), then back ticks `` ` ` `` to embed a [roll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#roll) into an otherwise ordinary text message.
 
 > For example: ``.The orc hits you for `d12+3` damage.``
 
