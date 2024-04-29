@@ -30,7 +30,7 @@ You can use `+=` to add and `-=` to subtract from a modifier.
 ***
 
 ## Unusual Modifier Use (`/roll`)
-You can use `{}` to embed modifiers anywhere in a command.
+You can use `{}` to embed modifiers anywhere in a [roll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#roll).
 
 > For example if `mod1` is `5` and `mod2` is `6`, `{mod1}d{mod2}` will roll `5d6`.
 
