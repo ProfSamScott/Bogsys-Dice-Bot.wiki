@@ -1,5 +1,5 @@
 ## Server-Level Commands
-All the commands listed here require 'Manage Server' permissions. 
+All the commands listed here require `Manage Server` permissions. 
 
 ***
 
