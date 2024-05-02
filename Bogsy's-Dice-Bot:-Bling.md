@@ -1,8 +1,8 @@
-## Managing Your Bling (/bling, /bling_reset)
+## Managing Your Bling (`/bling`, `/bling_reset`)
 'Bling' refers to the emojis that surround the result of your roll. By default, the `:sparkles:` ✨ emoji is used.
 
-- Use `mybling ___` to change your bling
-- Use `mybling` on its own to reset your bling
+- Use `mybling ___` or the `/bling` slash command to change your bling
+- Use `mybling` on its own or the `/bling_reset` slash command to reset your bling
 
 Here are some examples: 
 - `mybling ❤️`
