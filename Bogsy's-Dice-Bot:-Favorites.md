@@ -10,7 +10,7 @@ You can mark some of your [user aliases](https://github.com/ProfSamScott/bogsy-s
 ## Managing and Using Favorites
 Favorites show up with a `🔹` marker when you use the `list` command.
 
-- You can use the `/button` slash command to bring up a set of [buttons](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Buttons) for your favorites.
+- You can use the `/button` [slash command](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Slash) to bring up a set of [buttons](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Buttons) for your favorites.
 
 ***
 
