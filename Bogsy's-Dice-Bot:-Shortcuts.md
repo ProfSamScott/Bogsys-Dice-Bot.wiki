@@ -24,9 +24,13 @@ Use the semicolon `;` instead of a comma `,` for creating [multiroll](https://gi
 ## Shortcuts with Placeholders (`/shortcut`, `/roll`)
 `attack == d20+str >= %, 2d6+5` creates a shortcut with a placeholder `%` to be filled in Later. You can specify what goes in the '%' spot when you use the shortcut.
 
-- For example: `attack %12` will run the `attack` shortcut with '12' filled in for the placeholder.
+- For example, `attack %12` will run the `attack` shortcut with '12' filled in for the placeholder.
 
-You can put any number of placeholders in a shortcut. You can put them wherever you like and fill them with anything you like using multiple `%` after the shortcut. If you don't specify a value for a placeholder, it will be filled with nothing.
+You can put any number of placeholders in a shortcut. 
+- For example, `attack == d20+str+% >= %` contains two placeholders. Use it like this: `attack %d4 %15`
+
+If you don't specify a value for a placeholder when using a shortcut, it will be filled with nothing.
+- For example `attack == d20+str %` can be used as `attack`, `attack +5`, `attack -d4`, etc.
 
 ***
 
