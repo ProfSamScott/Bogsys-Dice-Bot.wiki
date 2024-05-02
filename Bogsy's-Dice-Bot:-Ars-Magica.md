@@ -1,7 +1,7 @@
 ## Ars Magica Support
 Ars Magica players might find the `stress` and `botch` [aliases](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#alias) useful.
-- Use the `stress` in a  [roll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#roll) to roll a stress die.
-- Use `.stress #` for a stress die that automatically rolls # botch dice on a 0.
+- Use `stress` in a  [roll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#roll) to roll a stress die.
+- Use `stress #` for a stress die that automatically rolls # botch dice on a 0.
 - Use the `stress` [roll tag](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#roll-tag) to convert d10s in the [roll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#roll) to stress dice
 - Use `botch` to roll a botch die or `botch #` to roll # botch dice
 
