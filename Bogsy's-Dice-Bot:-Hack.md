@@ -1,7 +1,7 @@
 ## HackMaster Support
 Players of [HackMaster](https://en.wikipedia.org/wiki/HackMaster) might find the following useful.
 
-- Use the `:pe` [dice tag](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#dice-tag) for penetrating dice.
+- Use the `:pe` [dice tag](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Tags) for penetrating dice.
 
 ***
 
