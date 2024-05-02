@@ -18,7 +18,7 @@ A shortcut can only be used on its own (for example, you can't say `attack + 3` 
 Use the semicolon `;` instead of a comma `,` for creating [multiroll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Multirolls) shortcuts.
 
 - For example, `multi==d6;d8+1;d10` defines `multi` as a shortcut to a [multiroll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Multirolls).
-- On the other hand, `multi==d6,d8+1,d10` is a [multiroll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Multirolls)that defines a shortcut and then rolls `d8+1` and `d10`.
+- On the other hand, `multi==d6,d8+1,d10` is a [multiroll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Multirolls) consisting of `multi==d6`, `d8+1`, and `d10`.
 
 ***
 
