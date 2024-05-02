@@ -8,7 +8,7 @@ A group is a name that you give to a set of [aliases](https://github.com/ProfSam
 *** 
 
 ## Managing Groups (`/list`, `/group`, `/rename_group`)
-Use `list` to list [aliases](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#user-alias) in the current group and [server](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Server).
+Use `list` to list [aliases](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#alias) in the current group and [server](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Server).
 
 Use `list ___` to search the list for something.
 
