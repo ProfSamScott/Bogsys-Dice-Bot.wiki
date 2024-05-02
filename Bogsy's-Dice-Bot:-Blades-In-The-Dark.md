@@ -12,7 +12,9 @@ Examples: 'bitd 5', 'bitd', 'bitd 0', 'bitd neg 1'
 ***
 
 ## How the Dice Bot Responds
-The dice bot will report the lowest or highest die as appropriate and you will get emojies for full success(, critical success, partial success (:white_sun_small_cloud:), or bad outcome'
+The dice bot will report the lowest or highest die as appropriate.
+
+You will get emojis for full success, critical success, partial success, or a bad outcome
 
 ***
 
