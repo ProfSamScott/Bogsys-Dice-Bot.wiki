@@ -8,7 +8,7 @@ Examples of use:
 - `awroll + 2`
 - `awroll + sharp`
 
-You can use the `awroll` [alias](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#user-alias) in a [quickroll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#quickroll)
+You can use the `awroll` [alias](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#alias) in a [quickroll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#quickroll)
 - For example, `attack = awroll + str`
 
 Players of [Brindlewood Bay](http://www.brindlewoodbay.com/brindlewood-bay.html) and similar games can use the `.adv` or `.dis` [roll tags](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#roll-tag) along with `awroll`
