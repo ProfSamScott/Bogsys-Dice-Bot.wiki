@@ -2,8 +2,8 @@
 A group is a name that you give to a set of [aliases](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#alias). 
 
 - By default, you're in the `main` group when you use the bot for the first time.
-- When you switch to a new group, you get a blank slate to add new [aliases](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#user-alias).
-- When you switch to an existing group, you get access to all the [aliases](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#user-alias) that were created there.
+- When you switch to a new group, you get a blank slate where you can add and use new [aliases](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#alias).
+- When you switch to an existing group, you get access to all the [aliases](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#alias) that you created in that group.
 
 *** 
 
