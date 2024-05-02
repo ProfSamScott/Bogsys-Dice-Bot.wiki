@@ -1,5 +1,5 @@
 # Tables (`/table`, `/roll`)
-`encounter = d4 !1 Monster !2-3 Trap !4 puzzle` creates a new table [alias](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#user-alias) called `encounter`. This [alias](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#user-alias) belongs to the user who created it.
+`encounter = d4 !1 Monster !2-3 Trap !4 puzzle` creates a new table [alias](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#alias) called `encounter`. This [alias](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#alias) belongs to the user who created it.
 
 - Use it in a [roll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#roll), like this: `encounter`.
 - You can add the `brief`, `secret`, or `hd` roll tag.
