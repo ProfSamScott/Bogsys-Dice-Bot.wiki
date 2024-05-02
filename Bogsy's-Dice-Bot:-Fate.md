@@ -3,7 +3,12 @@ Players using [fate dice](https://fate-srd.com/fate-core/what-you-need-play) (a.
 
 - Use `fate` on its own to roll 4 fate dice.
 - Use `fate #` where # is the number of dice you want to roll.
-- Examples: 'fate', 'fate 10', 'fate 2 + 2d6 - 1'
+
+Here are some examples:
+- `fate`
+- `fate 10`
+- `fate 2 + 2d6 - 1`
+
 ***
 
 ## Next Topic
