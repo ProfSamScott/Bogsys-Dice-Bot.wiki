@@ -1,5 +1,5 @@
 # Favorites (`/favorites`, `/buttons`)
-You can mark some of your [aliases](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#user-alias) as `favorites`.
+You can mark some of your [user aliases](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#user-alias) as `favorites`.
 
 - Use the `fav` [command](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#command) to add (`+`) and remove (`-`) favorites, like this: `.fav +perception -attack +damage`.
 - List all favorites with `fav` on its own.
