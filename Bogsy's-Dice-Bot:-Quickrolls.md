@@ -1,5 +1,5 @@
 ## Quickrolls (`/quickroll`, `/roll`)
-`attack = 2d20:kh1 + str` creates a new quickroll [alias](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#user-alias) called `attack`. This [alias](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#user-alias) belongs to the user who created it.
+`attack = 2d20:kh1 + str` creates a new quickroll [alias](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#user) called `attack`. This [alias](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#user-alias) belongs to the user who created it.
 
 - Use it in a [roll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#roll), like this: `attack`.
 - You can add [roll tags](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Tags), like this: `attack.x2.adv`.
