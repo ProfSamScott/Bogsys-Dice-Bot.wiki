@@ -1,4 +1,4 @@
-## Other Stuff (/get, /contact, /support, /usage)
+## Other Stuff (`/get`, `/contact`, `/support`, `/usage`)
 Use `get` to add Bogsy's Dice Bot to your server
 
 Use `contact` to get in touch with the user community and the developer.
