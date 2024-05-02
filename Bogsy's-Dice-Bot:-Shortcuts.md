@@ -14,6 +14,11 @@ A shortcut can store any [roll](https://github.com/ProfSamScott/bogsy-s-dice-bot
 ### The Limitations of Shortcuts
 A shortcut can only be used on its own (for example, you can't say `attack + 3` or `attack.adv`).
 
+### Note on Multiroll Shortcuts
+Use the semicolon `;` instead of a comma `,` for creating [multiroll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Multirolls) shortcuts.
+
+> For example, use 'multi==d6;d8+1;d10' instead of 'multi==d6,d8+1,d10')
+
 ***
 
 ## Shortcuts with Placeholders (`/shortcut`, `/roll`)
