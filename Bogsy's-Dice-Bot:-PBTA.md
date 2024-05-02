@@ -1,5 +1,5 @@
 ## PBTA Support
-Players of [Powered by the Apocalypse (PBTA)](https://en.wikipedia.org/wiki/Powered_by_the_Apocalypse) games such as [Apocalypse World](https://en.wikipedia.org/wiki/Apocalypse_World) may find the `awroll` [alias](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#user-alias) useful.
+Players of [Powered by the Apocalypse (PBTA)](https://en.wikipedia.org/wiki/Powered_by_the_Apocalypse) games such as [Apocalypse World](https://en.wikipedia.org/wiki/Apocalypse_World) may find the `awroll` [alias](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#alias) useful.
 
 You can use `awroll` in a [roll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#roll) for a special `2d6` [dice set](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#dice-set). You will get an emoji for success, partial success, or failure
 
