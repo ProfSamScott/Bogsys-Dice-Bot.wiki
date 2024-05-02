@@ -4,7 +4,7 @@ Slash commands are still relatively new on discord. Here's what you need to know
 - Bogsy's Dice Bot originally operated with [prefixed commands](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#command-prefix) and was able to retain this functionality after Discord switched to slash commands.
 - These help documents assume that you're using [prefixed commands](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#command-prefix) in most cases, but much of the same functionality is available via slash commands. 
 - When slash command support is available, it's noted in the heading of the section by listing the relevant commands (e.g. `/bling`, `/bling_reset`). 
-- Slash commands are largely self-documenting so you should be able to figure out how to use them from the description of the prefixed commands.
+- Slash commands are largely self-documenting so you should be able to figure out how to use them from the description of the prefixed commands in the help documents.
 
 If you're not seeing slash commands on your server, you may need to re-invite the bot with the `get` command.
 
