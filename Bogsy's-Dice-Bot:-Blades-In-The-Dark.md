@@ -1,4 +1,4 @@
-##Blades in the Dark Support
+## Blades in the Dark Support (`/roll`)
 Players of [Blades in the Dark](https://en.wikipedia.org/wiki/Blades_in_the_Dark) may find the `bitd` [alias](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#alias) useful.
 
 Use the [alias](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#alias) `bitd` or `blades` in a [roll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#roll) for a special 2d6 [dice set](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#dice-set).
