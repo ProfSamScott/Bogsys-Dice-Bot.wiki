@@ -1,4 +1,4 @@
-## Rolling Weird Dice (/roll)
+## Rolling Weird Dice (`/roll`)
 
 Use square brackets `[ ]` to define weird dice.
 
