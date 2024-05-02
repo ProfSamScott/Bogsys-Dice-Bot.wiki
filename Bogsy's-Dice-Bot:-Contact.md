@@ -1,4 +1,4 @@
-## Contact
+## Contact (`/get`)
 Bogsy's Dice Bot has an active user community. To get in touch, join the [House of Bogsy](https://discord.gg/Ut3eupzgdJ) server on discord.
 
 ***
