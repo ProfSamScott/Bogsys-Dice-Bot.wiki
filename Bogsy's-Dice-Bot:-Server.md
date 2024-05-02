@@ -30,8 +30,7 @@ Use the [prefixed command](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki
 ## Command Prefix
 Use the [prefixed command](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#command-prefix) `prefix _` to change the command prefix on your server.
 
-***
-## Help, I Forgot My Command Prefix!
+### Help, I Forgot My Command Prefix!
 If you have forgotten your command prefix, use a bot mention to send the `prefix` command to change it.
 - For example, `@Bogsy's Dice Bot` `prefix .`
 
