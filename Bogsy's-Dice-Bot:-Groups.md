@@ -1,5 +1,5 @@
 # What is a Group?
-A group is a name that you give to a set of [aliases](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#user-alias). 
+A group is a name that you give to a set of [aliases](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#alias). 
 
 - By default, you're in the `main` group when you use the bot for the first time.
 - When you switch to a new group, you get a blank slate to add new [aliases](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#user-alias).
