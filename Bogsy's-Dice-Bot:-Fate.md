@@ -1,4 +1,4 @@
-# Fate Dice (/roll)
+# Fate Dice (`/roll`)
 Players using [fate dice](https://fate-srd.com/fate-core/what-you-need-play) (a.k.a. 'fudge dice') can use the special `fate` [alias](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#alias).
 
 - Use `fate` on its own to roll 4 fate dice.
