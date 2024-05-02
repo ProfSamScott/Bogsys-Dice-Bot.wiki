@@ -7,7 +7,12 @@ Use the [alias](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Di
 You can also make different rolls.
 - To set the number of dice (other than 2), use `.bitd #`
 - For negative dice use `.bitd neg #`
-Examples: 'bitd 5', 'bitd', 'bitd 0', 'bitd neg 1'
+
+Here are some examples
+- `bitd 5`
+- `bitd`
+- `bitd 0`
+- `bitd neg 1`
 
 ***
 
