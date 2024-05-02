@@ -1,4 +1,4 @@
-## Ars Magica Support
+## Ars Magica Support (`/roll`)
 [Ars Magica](https://en.wikipedia.org/wiki/Ars_Magica) players might find the `stress` and `botch` [aliases](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#alias) useful.
 - Use `stress` in a  [roll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#roll) to roll a stress die.
 - Use `stress #` for a stress die that automatically rolls # botch dice on a 0.
