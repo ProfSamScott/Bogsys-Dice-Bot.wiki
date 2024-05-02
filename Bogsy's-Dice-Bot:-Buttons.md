@@ -1,27 +1,24 @@
 # Buttons (`/buttons`, `/favorites`)
 Use the `/buttons` slash command to create a set of dice buttons.
 
-> You can create buttons for a set of `generic` rpg dice, for all the [`server`](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Server) [aliases](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#user-alias), for your [`favorite`](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Favorites) [aliases](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#user-alias), or for a `custom` space-separated list of [aliases](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#user-alias).
-
-> You can also send the button [rolls](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#rolls) to another channel so your buttons don't clutter things up.
+- You can create buttons for a set of `generic` rpg dice, for all the [`server`](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Server) [aliases](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#user-alias), for your [`favorite`](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Favorites) [aliases](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#user-alias), or for a `custom` space-separated list of [aliases](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#user-alias).
+- You can also send the button [rolls](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#rolls) to another channel so your buttons don't clutter things up.
 
 ***
 
 ## Button Access Levels
 You can set the `access` to `private`, `public`, or `persistent`.
 
-> `private` buttons are only visible to you. They are ephemeral and will not last forever.
-
-> `public` buttons are visible to everyone. Anybody who presses the button will roll that 
-
-> `persistent` buttons are public and stay at the bottom of the channel until dismissed.
+- `private` buttons are only visible to you. They are ephemeral and will not last forever.
+- `public` buttons are visible to everyone. Anybody who presses the button will roll that 
+- `persistent` buttons are public and stay at the bottom of the channel until dismissed.
 
 ***
 
 ## IMPORTANT NOTE
 When the bot restarts for an update or maintenance, existing buttons will become unresponsive.
 
-> Reply `r` to a button message to refresh that set of buttons. 
+- Reply `r` to a button message to refresh that set of buttons. 
 
 ***
 
