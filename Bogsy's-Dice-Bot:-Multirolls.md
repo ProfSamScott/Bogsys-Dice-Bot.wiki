@@ -5,31 +5,29 @@ A multiroll is a single [command](https://github.com/ProfSamScott/bogsy-s-dice-b
 ### Repetition
 You can repeat a [roll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#roll) multiple times by preceding it with `#x` like this:
 
-> `3x d20-2`
-
-> `10x 2d6 "great sword"`.
+- `3x d20-2`
+- `10x 2d6 "great sword"`.
 
 ### Commas
 You can use a comma-separated list of [rolls](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#roll) like this: 
 
-> `attack, damage`
-
-> `d20+str.adv, 2d6+5, d8-2`.
+- `attack, damage`
+- `d20+str.adv, 2d6+5, d8-2`.
 
 ### Histograms
 You can get a [histogram](https://en.wikipedia.org/wiki/Histogram) of your rolls by preceding it with `#h` like this: 
 
-> `10h 2d6`
+- `10h 2d6`
 
 ### Logic
 You can add logic to a multiroll using `>=` or `<=`
 
-> For example: in `attack >= 15, damage, save`, the `damage` and `save` [rolls](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#roll) will only happen if the `<=` or `>=` condition is met.
+- For example: in `attack >= 15, damage, save`, the `damage` and `save` [rolls](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#roll) will only happen if the `<=` or `>=` condition is met.
 
 ### Embedded Multirolls
 You can use multiple [embeddings](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Embeddings) in one string. This has the same effect as a comma-separated multiroll.
 
-> For example: ``The orc hits `attack >= 15` for `d12+2` damage.`` is equivalent to the multiroll `attack >= 15, d12+2`.
+- For example: ``The orc hits `attack >= 15` for `d12+2` damage.`` is equivalent to the multiroll `attack >= 15, d12+2`.
 
 ***
 
