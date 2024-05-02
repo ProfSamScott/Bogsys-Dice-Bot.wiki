@@ -25,6 +25,9 @@ A special instruction for a Dice Set, marked with a colon (e.g. `2d6:exi` or `d2
 ## Roll Tag
 A special instruction for a Roll, marked with a dot (e.g. `d20 - d4 + 5.adv` or `2d6.x2d`).
 
+## Alias
+A name for a dice set or roll. Bogsy's Dice Bot contains some special aliases, but most aliases are user defined.
+
 ## User Alias
 A name that a user assigns and then uses to make a Roll.
 
