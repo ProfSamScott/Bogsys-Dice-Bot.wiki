@@ -3,7 +3,7 @@ Use `get` to add Bogsy's Dice Bot to your server
 
 Use `contact` to get in touch with the user community and the developer.
 
-Use `usage` to check your bill.
+Use `usage` to check how much you've used the bot.
 
 Use `support` to give back.
 
