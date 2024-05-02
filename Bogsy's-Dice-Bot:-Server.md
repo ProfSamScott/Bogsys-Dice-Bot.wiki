@@ -3,7 +3,7 @@ All the commands listed here require `Manage Server` permissions.
 
 ***
 
-## Server Aliases (/modifier, /quickroll, /table, /shortcut, /delete)
+## Server Aliases (`/modifier`, `/quickroll`, `/table`, `/shortcut`, `/delete`)
 Use the `srvr:` prefix or the `access` parameter of a [slash command](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Slash) to define server-wide [aliases](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#alias)
 
 - For example, `srvr:mod = 5`, `srvr:roll = d20 + d4 + mod`, `srvr:roll == d8; d0; d12`, `srvr:roll=` (to delete)
@@ -12,7 +12,7 @@ Users access [server aliases](https://github.com/ProfSamScott/bogsy-s-dice-bot/w
 
 If there is a name conflict between a user and server [alias](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology), the server wins.
 
-### Server Alias Use Case
+### Server Alias Use Cases
 Use [server aliases](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#server-alias) any time you want the users to use a roll that you define.
 
 You can define a server [quickroll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Quickroll) that makes use of individual users' [modifiers](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Modifiers].
@@ -35,7 +35,7 @@ If you have forgotten your command prefix, use a bot mention to send the `prefix
 - For example, `@Bogsy's Dice Bot` `prefix .`
 
 ***
-## Default Bling (/bling, /bling_reset)
+## Default Bling (`/bling`, `/bling_reset`)
 Use `bling ___` to change the default bling on your server
 
 Use `bling` on its own or the [slash command](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Slash) `/bling_reset` to reset the default to `:sparkles:` ✨
@@ -43,14 +43,14 @@ Use `bling` on its own or the [slash command](https://github.com/ProfSamScott/bo
 Users can use [`mybling`](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Bling) to override the default.
 
 ***
-## 💥 and 🎈 (/crit)
+## 💥 and 🎈 (`/crit`)
 
 Use `crit on` to turn on 💥 and 🎈 for critical hits and critical fails on a d20 roll.
 
 USe 'crit off' to turn them off
 
 ***
-## Verbose (/verbose)
+## Verbose (`/verbose`)
 
 Use `verbose on` to make all messages from the bot public (except private buttons), and allow prefixed commands to remain visible.
 
