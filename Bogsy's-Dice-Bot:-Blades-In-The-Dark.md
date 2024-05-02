@@ -1,3 +1,19 @@
+##Blades in the Dark Support
+Players of [Blades in the Dark](https://en.wikipedia.org/wiki/Blades_in_the_Dark) may find the `bitd` [alias](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#alias) useful.
+
+Use the [alias](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#alias) 'bitd' or 'blades' in a [roll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#roll) for a special 2d6 [dice set](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#dice-set).
+- For example, `blades` or `bitd` on its own rolls 2d6 with a special interpretation
+
+You can also make different rolls.
+- To set the number of dice (other than 2), use `.bitd #`
+- For negative dice use `.bitd neg #`
+Examples: 'bitd 5', 'bitd', 'bitd 0', 'bitd neg 1'
+
+***
+
+## How the Dice Bot Responds
+The dice bot will report the lowest or highest die as appropriate and you will get emojies for full success(, critical success, partial success (:white_sun_small_cloud:), or bad outcome'
+
 ***
 
 ## Next Topic
