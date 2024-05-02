@@ -1,5 +1,5 @@
 # Buttons (`/buttons`, `/favorites`)
-Use the `/buttons` slash command to create a set of dice buttons.
+Use the `/buttons` [slash command](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Slash) to create a set of dice buttons (there is no [prefixed command](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#command-prefix) available for `/buttons`.
 
 - You can create buttons for a set of `generic` rpg dice, for all the [`server` aliases](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#server-alias), for your [`favorite`](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Favorites) [user aliases](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#user-alias), or for a `custom` space-separated list of [aliases](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#alias).
 - You can also send the button [rolls](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#rolls) to another channel so your buttons don't clutter things up.
