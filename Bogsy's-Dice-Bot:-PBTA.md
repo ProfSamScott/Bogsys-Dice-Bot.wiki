@@ -12,6 +12,7 @@ You can use the `awroll` [alias](https://github.com/ProfSamScott/bogsy-s-dice-bo
 - For example, `attack = awroll + str`
 
 Players of [Brindlewood Bay](http://www.brindlewoodbay.com/brindlewood-bay.html) and similar games can use the `.adv` or `.dis` [roll tags](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#roll-tag) along with `awroll`
+- For example, `awroll + sharp .adv`
 
 ***
 
