@@ -1,6 +1,6 @@
 ## Rolling Weird Dice (/roll)
 
-Use square brackets to define weird dice.
+Use square brackets `[ ]` to define weird dice.
 
 - For example, `6d[2 4 6 8]` rolls 6d4 but with the values 2, 4, 6, and 8 on its faces.
 
