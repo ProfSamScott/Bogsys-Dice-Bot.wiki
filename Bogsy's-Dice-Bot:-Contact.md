@@ -1,5 +1,5 @@
 ## Contact
-Bogsy's Dice Bot has an active user community. To get in touch with other users and the developer, join the [House of Bogsy](https://discord.gg/Ut3eupzgdJ) server on discord.
+Bogsy's Dice Bot has an active user community. To get in touch, join the [House of Bogsy](https://discord.gg/Ut3eupzgdJ) server on discord.
 
 ***
 
