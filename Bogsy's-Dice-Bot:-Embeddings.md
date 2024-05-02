@@ -1,13 +1,12 @@
 # Embedded Rolls
 Use the [command prefix](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#command-prefix), then back ticks `` ` ` `` to embed a [roll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#roll) into an otherwise ordinary text message.
 
-> For example: ``.The orc hits you for `d12+3` damage.``
-
-> If you don't like back ticks you can use the `#` character instead.
+- For example: ``.The orc hits you for `d12+3` damage.``
+- If you don't like back ticks you can use the `#` character instead.
 
 You can use multiple embeddings in one string. This has the same effect as a comma-separated [multiroll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Multiroll).
 
-> For example: ``The orc hits `attack >= 15` for `d12+2` damage`` is equivalent to ``attack >= 15, d12+2``.
+- For example: ``The orc hits `attack >= 15` for `d12+2` damage`` is equivalent to ``attack >= 15, d12+2``.
 
 ***
 
