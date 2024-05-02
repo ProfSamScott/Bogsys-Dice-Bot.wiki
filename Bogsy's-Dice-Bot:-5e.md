@@ -1,4 +1,4 @@
-## 5e Support
+## 5e Support (`/roll`)
 The following features might be particularly useful for [5e](https://en.wikipedia.org/wiki/Editions_of_Dungeons_%26_Dragons#Dungeons_&_Dragons_5th_edition) players.
 
 - The `.adv` and `.dis` [roll tags](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Tags) let you make a [roll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#roll) with advantage or disadvantage (applies to d20s only).
