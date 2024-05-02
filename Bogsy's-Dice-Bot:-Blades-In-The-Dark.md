@@ -4,7 +4,7 @@ Players of [Blades in the Dark](https://en.wikipedia.org/wiki/Blades_in_the_Dark
 Use the [alias](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#alias) `bitd` or `blades` in a [roll](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#roll) for a special 2d6 [dice set](https://github.com/ProfSamScott/bogsy-s-dice-bot/wiki/Bogsy's-Dice-Bot:-Terminology#dice-set).
 - For example, `blades` or `bitd` on its own rolls 2d6 with a special interpretation
 
-You can also make different rolls.
+You can also modify the `bitd` roll in the following ways:
 - To set the number of dice (other than 2), use `.bitd #`
 - For negative dice use `.bitd neg #`
 
