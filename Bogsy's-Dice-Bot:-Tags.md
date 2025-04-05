@@ -28,6 +28,7 @@ Dice tags can be included in [quickrolls](https://github.com/ProfSamScott/bogsy-
 - `:/#` divides the total by `#`, rounding down (use `:/#u` to round up or `:/#r` to round normally).
 - `:ct#` counts the dice that rolled `#` or more (instead of adding).
 - `:big` and `:small` report the biggest or smallest (instead of adding).
+- `:mode` reports the most frequently rolled number (instead of adding). Ties go to the highest number.
 
 ***
 
